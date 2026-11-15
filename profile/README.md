@@ -15,6 +15,9 @@ built to those specs.
   you tested.
 - **[compatibility](https://github.com/frame-commons/catalog/blob/main/COMPAT.md)**: what
   works on which SteamOS and SteamVR version, built from those records as projects add them.
+- **[xr-tweak](https://github.com/frame-commons/xr-tweak)**: the first part. Per-app render
+  resolution, sharpening and foveation level for native OpenXR apps on the Frame, as an OpenXR
+  layer, with a test bench that needs no headset. Fork it to start your own layer.
 
 You don't need to join anything to be listed or to use any of it.
 [Charter](https://github.com/frame-commons/.github/blob/main/CHARTER.md).
