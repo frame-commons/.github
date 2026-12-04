@@ -1,0 +1,24 @@
+name: Question
+description: How do I…, does it work with…, is it meant to…
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything. If the README already answers it and we missed that, we'll say so kindly, and maybe fix the README.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you've tried or read so far
+      description: Optional. It saves us asking.
+  - type: input
+    id: headset
+    attributes:
+      label: SteamOS and SteamVR versions
+      description: Optional, if it is about the headset.

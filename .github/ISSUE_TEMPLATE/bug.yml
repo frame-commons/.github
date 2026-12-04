@@ -1,0 +1,42 @@
+name: Bug
+description: Something in one of our parts doesn't work the way its README says.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. If the problem is in the headset itself (SteamOS or SteamVR) and not in our part, Valve's tracker is the place: https://github.com/ValveSoftware/SteamOS/issues
+
+        **Everything here is public.** Before you paste a log, read it and remove anything you don't want on the internet: serial numbers, your user name, Wi-Fi names, IP or MAC addresses.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got instead.
+      placeholder: "e.g. ran `xr-tweak set 1.2` and started the game; resolution stayed the same"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The fewest steps that show it. "Only happened once" is useful to know too.
+  - type: input
+    id: version
+    attributes:
+      label: Which version of our part
+      description: A release, or the commit you installed from (`git log -1 --oneline` in its folder).
+    validations:
+      required: true
+  - type: input
+    id: headset
+    attributes:
+      label: SteamOS and SteamVR versions
+      description: From Settings > System on the headset. Say "not on a headset" if you hit it on a PC.
+      placeholder: "e.g. SteamOS 0.5.11 stable, and the SteamVR version"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or error output
+      description: Paste it as text; it will be shown as code. Remove anything private first.
+      render: shell

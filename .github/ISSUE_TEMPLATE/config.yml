@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A security problem
+    url: https://github.com/frame-commons/.github/blob/main/SECURITY.md
+    about: Please don't open a public issue. Report it privately from the repo's Security tab.
+  - name: The headset itself won't charge, crashes or updates badly
+    url: https://github.com/ValveSoftware/SteamOS/issues
+    about: Problems in SteamOS or SteamVR belong with Valve. Link the issue here if one of our parts is involved.
+  - name: Add a project to the catalog
+    url: https://github.com/frame-commons/catalog#getting-listed
+    about: A GitHub topic on your repo, a one-line pull request, or a steam-frame.yml. No issue needed.

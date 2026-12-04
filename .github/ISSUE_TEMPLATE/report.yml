@@ -1,0 +1,45 @@
+name: Headset report
+description: You ran one of our parts on a real Steam Frame. Tell us how it went, good or bad.
+title: "Report: "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Some of our parts are tested mostly on recorded data and on few headsets. A short note from your headset, even "it just worked", tells us more than another round of tests.
+
+        **Everything here is public.** Remove serial numbers, user names, Wi-Fi names and addresses from anything you paste.
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options:
+        - It worked
+        - It partly worked
+        - It didn't work
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version of our part
+      description: A release, or the commit you installed from.
+    validations:
+      required: true
+  - type: input
+    id: headset
+    attributes:
+      label: SteamOS and SteamVR versions
+      placeholder: "e.g. SteamOS 0.5.11 beta, and the SteamVR version"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you ran and what you saw
+      placeholder: "e.g. installed with ./install.sh, unplugged and replugged the charger twice; it warned both times"
+  - type: textarea
+    id: attach
+    attributes:
+      label: Log or report file
+      description: Optional. Drag a file here or paste text. Read it first.
